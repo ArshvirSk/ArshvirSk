@@ -29,7 +29,6 @@ I build production-grade SaaS and **agentic AI systems**: multi-agent LangGraph 
 | 🎓 **Certified** | Google Cloud skill badges: GenAI apps with Gemini / Imagen / Streamlit, Vertex AI prompt design |
 
 ---
-
 ## 🛠️ Tech Stack
 <table>
   <tr>
