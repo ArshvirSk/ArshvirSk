@@ -6,6 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=F76B1C&center=true&vCenter=true&width=700&lines=Building+multi-agent+systems+%26+production+SaaS;LangGraph+%E2%80%A2+FastAPI+%E2%80%A2+Next.js+%E2%80%A2+Supabase;Final-year+Computer+Engineering+%40+SFIT+Mumbai" alt="Typing SVG" />
 </a>
 
+
 <br/>
 <a href="https://www.arshvirskalsi.com/"><img src="https://img.shields.io/badge/Portfolio-arshvirskalsi.com-F76B1C?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://leetcode.com/ArshvirSk"><img src="https://img.shields.io/badge/LeetCode-ArshvirSk-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
