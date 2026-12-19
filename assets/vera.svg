@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101B20"/><stop offset="1" stop-color="#080D11"/></linearGradient>
+ <pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#A8B8B2" stroke-opacity=".06"/></pattern>
+</defs>
+<rect width="900" height="390" rx="22" fill="url(#g)"/><rect width="900" height="390" rx="22" fill="url(#p)"/>
+<path d="M32 72H868" stroke="#35464A"/><text x="42" y="46" fill="#6EE7B7" font-family="monospace" font-size="17" letter-spacing="4">01 / AGENT TRUST INFRASTRUCTURE</text>
+<text x="42" y="142" fill="#F1EBDD" font-family="Georgia,serif" font-size="65" font-weight="bold">VERA</text>
+<text x="46" y="181" fill="#A9B8B4" font-family="monospace" font-size="19">Verifying every robot and agent</text>
+<rect x="575" y="110" width="250" height="190" rx="14" fill="#0B1317" stroke="#2C6652" stroke-width="2"/>
+<path d="M625 206L682 145L738 206L682 265Z" fill="none" stroke="#6EE7B7" stroke-width="5"/>
+<path d="M658 205L677 224L714 184" fill="none" stroke="#F0E9D8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800" cy="128" r="8" fill="#6EE7B7"/>
+<text x="42" y="350" fill="#617276" font-family="monospace" font-size="14">ARSHVIRSK / SELECTED WORK</text>
+<circle cx="842" cy="344" r="7" fill="#6EE7B7"/>
+</svg>
