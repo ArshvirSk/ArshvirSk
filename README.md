@@ -1,4 +1,3 @@
-<!-- Header banner -->
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F76B1C,100:111111&height=190&section=header&text=Arshvir%20Singh%20Kalsi&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Engineer&descSize=18&descAlignY=58" alt="Arshvir Singh Kalsi" width="100%" />
 
