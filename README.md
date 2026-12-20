@@ -20,7 +20,7 @@ I'm a final-year **B.E. Computer Engineering** student at **St. Francis Institut
 
 I build production-grade SaaS and **agentic AI systems**: multi-agent LangGraph pipelines, RAG with real evaluation harnesses, and privacy-first self-hosted tools. I like taking a project from a PRD all the way to something deployed and measurable.
 
-|  |  |
+| | |
 |---|---|
 | 🏢 **Now** | Full Stack Developer |
 | 🧑‍💻 **Freelance** | Fiverr · Upwork · Contra |
