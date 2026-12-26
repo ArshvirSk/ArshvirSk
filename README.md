@@ -43,6 +43,9 @@ I build production-grade SaaS and **agentic AI systems**: multi-agent LangGraph 
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+      <img src="https://img.shields.io/badge/Zustand-433E38?style=flat-square" />
+      <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -55,6 +58,8 @@ I build production-grade SaaS and **agentic AI systems**: multi-agent LangGraph 
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
       <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" />
       <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" />
+      <img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square" />
+      <img src="https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=flat-square" />
     </td>
   </tr>
   <tr>
@@ -64,6 +69,9 @@ I build production-grade SaaS and **agentic AI systems**: multi-agent LangGraph 
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square" />
+      <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square" />
+      <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square" />
     </td>
   </tr>
   <tr>
@@ -75,6 +83,8 @@ I build production-grade SaaS and **agentic AI systems**: multi-agent LangGraph 
       <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
       <img src="https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square" />
       <img src="https://img.shields.io/badge/SHAP-FF6F00?style=flat-square" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+      <img src="https://img.shields.io/badge/XGBoost-EB5B2A?style=flat-square" />
     </td>
   </tr>
   <tr>
@@ -104,6 +114,9 @@ I build production-grade SaaS and **agentic AI systems**: multi-agent LangGraph 
     <td>
       <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
       <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+      <img src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white" />
+      <img src="https://img.shields.io/badge/MapLibre-396CB2?style=flat-square&logo=maplibre&logoColor=white" />
     </td>
   </tr>
 </table>
@@ -118,16 +131,23 @@ I build production-grade SaaS and **agentic AI systems**: multi-agent LangGraph 
 |---|---|---|
 | **[Footnote](https://github.com/ArshvirSk/Footnote)** | Managed **SEO + AEO/GEO platform** that tracks how brands show up in AI answers and Google. Multi-engine collection across OpenAI, Gemini, Perplexity, xAI and Anthropic; an LLM judge gated on a 40-case golden set; technical audit with per-AI-crawler `robots.txt` and JSON-LD checks; PR-ready dev briefs. | Next.js · FastAPI · LangGraph · Arq · Neon (pgvector, RLS) |
 | **[PANCH](https://github.com/ArshvirSk/PANCH)** | **AI arbitration** for small cross-border disputes, built for the AWS *Zero to Shipped* hackathon. Three judges from different model families rule on blinded records, cross-examine, and escalate to a human; every step lands in a **SHA-256 hash-chained ledger** you can verify. [Live](https://main.d1hm3x5hny8fjb.amplifyapp.com) | AWS Bedrock · Step Functions · Lambda · DynamoDB · CDK |
+| **[SureScore](https://github.com/ArshvirSk/SureScore)** | Explainable **credit action planner**: a deterministic engine ranks cash-safe next steps, with guardrails and an optional in-browser logistic regression estimate trained on public UCI data. [Live](https://sure-score.vercel.app) | Next.js 15 · TypeScript · scikit-learn · Vitest |
 | **[SIM-OPS](https://github.com/ArshvirSk/SIM-OPS)** | Autonomous **churn-prevention** platform. Random Forest churn/CLV model (>85% accuracy) feeding Monitoring → Prediction → Decision → Action agents that trigger Slack / Jira / email / Twilio workflows. [Demo](https://sim-ops-demo.vercel.app) | Next.js 14 · LangChain · Scikit-learn · Supabase |
 | **[RegLens](https://github.com/ArshvirSk/RegLens)** | *(In progress)* Cited, temporally-aware **RAG over Indian banking regulation** (RBI / SEBI) and bank filings. Foundations done: corpus manifest, robots-aware fetcher, tracing, CI. | Python · FastAPI · Docker |
+| **[juris-rag](https://github.com/ArshvirSk/juris-rag)** | **RAG with inline citations** and a measured eval harness. Cross-encoder reranking lifted hit-rate@5 from 70% to 100% on a small golden set. | Python · ChromaDB · sentence-transformers · Gemini |
 | **[TalentRank AI](https://github.com/ArshvirSk/TalentRank-AI)** | 8-stage **candidate ranking pipeline** for the Redrob India Runs Data & AI Challenge, running CPU-only and offline. FAISS retrieval over `bge-small-en-v1.5` embeddings. *Team project; I built the data engineering and feature pipeline (100k candidate records → optimized Parquet).* | Python · FAISS · Parquet |
 | **[PatentLens](https://github.com/ArshvirSk/PatentLens)** | Prior-art patent search with a custom inverted index, TF-IDF and multi-zone scoring over 5,000 patents, evaluated with MAP / P@K / R@K. | Python · Flask |
+| **[THREVIA](https://github.com/ArshvirSk/Threvia)** | **Network threat analytics** on CICIDS2017 flows: MapReduce, Spark MLlib, streaming sketches (Bloom, DGIM, Flajolet-Martin) and PageRank, shown in a forensics dashboard. *Team project.* | PySpark · Flask · React |
+| **[SentryMesh](https://github.com/ArshvirSk/SentryMesh)** | Two-tier **IoT intrusion detection** demo: trains six classifiers, deploys the best accuracy/size trade-off to an edge tier, with a DBSCAN anomaly backstop. | XGBoost · scikit-learn · Flask |
 
 ### 🧩 Full-Stack Products
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[GhostRun](https://github.com/ArshvirSk/GhostRun)** | **Real-world GPS stealth chase game** for Android. Hunters see only delayed radar pings, with secrecy enforced server-side through Row-Level Security. [APK](https://github.com/ArshvirSk/GhostRun/releases/latest) | React Native · Expo · Supabase · PostGIS · MapLibre |
+| **[GroupLore](https://github.com/ArshvirSk/GroupLore)** | **Real-time multiplayer party games** for friend groups: 65 games on a server-authoritative engine, with guest join and TV mode. | Next.js 16 · Supabase · SSE · Zustand |
 | **[FaceVault](https://github.com/ArshvirSk/FaceVault)** | **Self-hosted, 100% local AI photo organizer.** InsightFace (RetinaFace + ArcFace) detection, HDBSCAN clustering, FAISS similarity search in under 100 ms, album sharing via invite / QR. | FastAPI · Next.js 15 · FAISS · InsightFace |
+| **[Overscroll](https://github.com/ArshvirSk/OverScroll)** | Android app that counts the Instagram Reels you scroll, with a floating mascot that reacts live. Fully offline, with no internet permission. | Kotlin · Accessibility Services |
 | **[AeroTrack](https://github.com/ArshvirSk/AeroTrack)** | Real-time flight tracking with a weather overlay and cost / ETA prediction. | React 19 · Vite · Tailwind 4 · Leaflet · Node/Express |
 | **[LogicLane](https://github.com/ArshvirSk/LogicLane)** | ML **urban traffic congestion predictor** (Gradient Boosting, ~85% accuracy) with live routing. [Live](https://logic-lane.vercel.app) | React 19 · Node/Express · Leaflet · OSRM |
 | **[FORGE](https://github.com/ArshvirSk/FORGE)** | Personal productivity app: focus mode, gym tracker, AI-generated workout routines, task and project tracking. Shipped as an Android APK. | React Native · Expo · Gemini |
@@ -146,6 +166,8 @@ I build production-grade SaaS and **agentic AI systems**: multi-agent LangGraph 
 
 | Project | What it is |
 |---|---|
+| **[APEX](https://github.com/ArshvirSk/APEX)** | Multi-agent system that turns a high-level company goal into a plan, with approval gates for high-risk actions. Next.js · FastAPI · Gemini · Supabase. |
+| **[Obsidian Vault Boilerplate](https://github.com/ArshvirSk/Obsidian-Vault-Boilerplate-for-Developers)** | Obsidian vault template for developers: project notes, ADRs, snippets and AI-agent prompts. |
 | **[P.A.L.](https://github.com/ArshvirSk/Personal-Assistant-for-Life-on-Campus)** | AI campus-onboarding co-pilot: RAG chat (Gemini + LangChain + ChromaDB), document / ID verification, peer matching. Next.js · Node · Supabase. *Team project.* |
 | **[Eventra](https://github.com/ArshvirSk/Eventra)** | AI event-planning assistant for college fests (scheduling, team assignments, budget tracking). The Techspark '25 winning build. *Team project.* |
 | **[MediTrack](https://github.com/ArshvirSk/MediTrack)** | Health tracking app from the MindSprint 48-hour hackathon. I built the Health Journal module (symptoms, medication logs, trend analytics). React · Node · MongoDB. *Team project.* |
