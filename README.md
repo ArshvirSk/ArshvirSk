@@ -202,7 +202,7 @@ I build production-grade SaaS and **agentic AI systems**: multi-agent LangGraph 
 ## Contribution City
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ArshvirSk/ArshvirSk/main/assets/contribution-city.svg" alt="Live 3D GitHub contribution city for ArshvirSk" width="100%" />
+  <img src="https://github.com/ArshvirSk/ArshvirSk/blob/main/assets/contribution-city.svg" alt="Live 3D GitHub contribution city for ArshvirSk" width="100%" />
 </p>
 
 <sub>Automatically refreshed daily from GitHub's contribution calendar.</sub>
